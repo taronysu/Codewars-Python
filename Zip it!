@@ -1,0 +1,7 @@
+https://www.codewars.com/kata/56aaf25213edd3a88a000002/train/python
+
+def lstzip(arr1, arr2, fn):
+    res = []
+    for i in range(min(len(arr1), len(arr2))):
+        res.append(fn(arr1[i], arr2[i]))
+    return res
