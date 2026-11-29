@@ -1,0 +1,4 @@
+https://www.codewars.com/kata/56aed5db9d5cb55de000001c/train/python
+
+def two_count(n):
+    return len(bin(n)[2:][::-1]) - len(bin(n)[2:][::-1].lstrip('0'))
