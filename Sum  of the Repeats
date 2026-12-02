@@ -1,0 +1,16 @@
+https://www.codewars.com/kata/56b4bae128644b5613000037/train/python
+
+def repeat_sum(lists):
+    frequency = {}
+    result_set = set()
+
+    for lst in lists:
+        unique_numbers = set(lst)
+        for num in unique_numbers:
+            frequency[num] = frequency.get(num, 0) + 1
+
+    for num in frequency:
+        if frequency[num] > 1:
+            result_set.add(num)
+
+    return sum(result_set)
