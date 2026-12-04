@@ -1,0 +1,11 @@
+https://www.codewars.com/kata/6b00d45ad1103df1762bded3/train/python
+
+def shadok(n):
+    syllables = ["GA", "BU", "ZO", "MEU"]
+    result = ''
+
+    while n > 0:
+        result = syllables[n % 4] + result
+        n = n // 4
+
+    return result or syllables[0]
