@@ -1,0 +1,14 @@
+https://www.codewars.com/kata/5b8be3ae36332f341e00015e/train/python
+
+def solve(s,k):
+    num_array = s.split(' ')
+    count = 0
+
+    for i in range(len(num_array)):
+        for j in range(len(num_array)):
+            if i != j:
+                concatenated = num_array[i] + num_array[j]
+                if int(concatenated) % k == 0:
+                    count += 1
+
+    return count
