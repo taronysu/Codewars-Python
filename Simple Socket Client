@@ -1,0 +1,17 @@
+https://www.codewars.com/kata/639107e0df52b9cb82720575/train/python
+
+import socket
+def socket_client():
+    server_address = ('localhost', 1111)
+    test_packet = b'Test Packet'
+    
+    try:
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
+            sock.settimeout(5)
+            sock.connect(server_address)
+            sock.sendall(test_packet)
+            response = sock.recv(1024)
+            
+            return response == test_packet
+    except socket.timeout:
+        return False
