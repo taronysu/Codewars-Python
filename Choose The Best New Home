@@ -1,0 +1,16 @@
+https://www.codewars.com/kata/6a1ed0948dc61cf16c9eb79f/train/python
+
+def choose_best_home(places, preferences, priorities):
+    scores = {}
+    
+    for place_name, traits in places.items():
+        score = 0
+        for index, trait in enumerate(priorities):
+            if trait in traits and traits[trait] == preferences[trait]:
+                score += 6 - index
+        scores[place_name] = score
+    
+    max_score = max(scores.values())
+    best_places = [name for name, score in scores.items() if score == max_score]
+    
+    return min(best_places) if best_places else None
