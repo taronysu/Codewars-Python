@@ -1,0 +1,15 @@
+https://www.codewars.com/kata/5b5736abf1d553f844000050/train/python
+
+def possible_positions(position):
+    x, y = ord(position[0]) - ord('a'), int(position[1]) - 1
+    moves = [
+        (x + 1, y + 2), (x + 1, y - 2), (x - 1, y + 2), (x - 1, y - 2),
+        (x + 2, y + 1), (x + 2, y - 1), (x - 2, y + 1), (x - 2, y - 1)
+    ]
+    
+    valid_moves = []
+    for mx, my in moves:
+        if 0 <= mx < 8 and 0 <= my < 8:
+            valid_moves.append(f"{chr(mx + ord('a'))}{my + 1}")
+    
+    return sorted(valid_moves)
