@@ -1,0 +1,11 @@
+https://www.codewars.com/kata/57b6f5aadb5b3d0ae3000611/train/python
+
+def get_length_of_missing_array(arrays):
+    if not arrays or any(arr is None or len(arr) == 0 for arr in arrays):
+        return 0
+    
+    lengths = sorted(len(arr) for arr in arrays)
+    for i in range(lengths[0], lengths[-1]):
+        if i not in lengths:
+            return i
+    return 0
