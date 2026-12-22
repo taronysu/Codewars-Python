@@ -1,0 +1,5 @@
+https://www.codewars.com/kata/5ad6266b673f2f067b000004/train/python
+
+from itertools import product
+def coin(n):
+        return sorted([''.join(p) for p in product('HT', repeat=n)])
