@@ -1,0 +1,11 @@
+https://www.codewars.com/kata/58a5aeb893b79949eb0000f1/train/python
+
+def shared_bits(a, b):
+    count = 0
+    bitwise_and = a & b
+
+    while bitwise_and > 0:
+        count += bitwise_and & 1
+        bitwise_and >>= 1
+
+    return count >= 2
