@@ -1,0 +1,4 @@
+https://www.codewars.com/kata/65001dd40038a647480989c8/train/python
+
+def sort_it(lst):
+    return sorted(lst, key=lambda x: x[0] if isinstance(x, list) else x)
