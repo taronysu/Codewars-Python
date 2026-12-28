@@ -1,0 +1,11 @@
+https://www.codewars.com/kata/556025c8710009fc2d000011/train/python
+
+def gr33k_l33t(s):
+    d = {
+        'a': 'α', 'b': 'β', 'd': 'δ', 'e': 'ε', 'i': 'ι', 
+        'k': 'κ', 'n': 'η', 'o': 'θ', 'p': 'ρ', 'r': 'π', 
+        't': 'τ', 'u': 'μ', 'v': 'υ', 'w': 'ω', 'x': 'χ', 
+        'y': 'γ'
+    }
+    
+    return ''.join(d[char.lower()] if char.lower() in d else char.lower() for char in s)
