@@ -1,0 +1,8 @@
+https://www.codewars.com/kata/561046a9f629a8aac000001d/train/python
+
+def lll(v):
+    return set(tuple(a) if isinstance(a, list) else a for a in v)
+
+
+def match_arrays(v, r):
+    return len(lll(v).intersection(lll(r)))
